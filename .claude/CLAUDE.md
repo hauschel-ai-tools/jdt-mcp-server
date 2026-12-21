@@ -7,7 +7,7 @@ Eclipse Plugin-Projekt mit Tycho. Der Build benötigt spezielle JVM-Optionen weg
 ### Kompilieren
 
 ```bash
-cd /home/naturzukunft/DEV/projects/java/jdt_mcp_plugin
+cd /home/naturzukunft/DEV/projects/kogn-io/arknet/jdt-mcp
 
 # Cache löschen falls korrupt
 rm -rf ~/.m2/repository/.cache/tycho/https/download.eclipse.org/releases/2025-12
@@ -28,7 +28,7 @@ MAVEN_OPTS="-Djdk.xml.maxGeneralEntitySizeLimit=0 -Djdk.xml.entityExpansionLimit
 
 Nach erfolgreichem Build liegt die Update-Site unter:
 ```
-file:///home/naturzukunft/DEV/projects/java/jdt_mcp_plugin/org.naturzukunft.jdt.mcp.site/target/repository
+file:///home/naturzukunft/DEV/projects/kogn-io/arknet/jdt-mcp/org.naturzukunft.jdt.mcp.site/target/repository
 ```
 
 In Eclipse: Help → Install New Software → Add → Local → obigen Pfad wählen
